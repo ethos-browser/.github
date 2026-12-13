@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Ethos Browser — Every agent gets a persona.">
+  <defs>
+    <radialGradient id="sun-dark" cx="84%" cy="32%" r="48%">
+      <stop offset="0%" stop-color="#93a278" stop-opacity="0.22" />
+      <stop offset="65%" stop-color="#151913" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="card-clip-dark">
+      <rect x="0.5" y="0.5" width="1199" height="299" rx="12" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card-clip-dark)">
+    <rect width="1200" height="300" fill="#151913" />
+    <rect width="1200" height="300" fill="url(#sun-dark)" />
+
+    <!-- Subtle architectural grid rule -->
+    <line x1="72" y1="234" x2="1128" y2="234" stroke="#ece6d8" stroke-opacity="0.14" stroke-width="1" />
+
+    <!-- Minimal geometric identity seal (concentric rings + spiral motif) -->
+    <g transform="translate(990, 128)" fill="none">
+      <circle r="92" stroke="#ece6d8" stroke-opacity="0.08" stroke-width="1" />
+      <circle r="68" stroke="#ece6d8" stroke-opacity="0.14" stroke-width="1" />
+      <circle r="44" stroke="#93a278" stroke-opacity="0.5" stroke-width="1.25" />
+      <path d="M 0 -24 A 24 24 0 1 1 -20.8 12 A 15 15 0 1 1 8 10 A 8 8 0 1 1 -3 -5" stroke="#ece6d8" stroke-opacity="0.82" stroke-width="1.6" stroke-linecap="round" />
+      <circle cx="0" cy="0" r="2.5" fill="#c05f36" />
+    </g>
+
+    <!-- Eyebrow -->
+    <circle cx="76" cy="70" r="3.5" fill="#93a278" />
+    <text x="90" y="74" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500" letter-spacing="2.2" fill="#a9ad9f">
+      ETHOS BROWSER · BY CELADOS
+    </text>
+
+    <!-- Headline -->
+    <text x="72" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Inter Tight', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="52" font-weight="500" letter-spacing="-1.6" fill="#ece6d8">
+      Every agent gets a persona.
+    </text>
+
+    <!-- Subhead -->
+    <text x="72" y="186" font-family="-apple-system, BlinkMacSystemFont, 'Inter Tight', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="400" letter-spacing="-0.2" fill="#c3c2b4">
+      Your team's real desktop browser — built for AI agents.
+    </text>
+
+    <!-- Footer metadata -->
+    <text x="72" y="264" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="0.8" fill="#8d917f">
+      DEDICATED PERSONAS  ·  TEAM LEASE GOVERNANCE  ·  HUMAN-IN-THE-LOOP TAKEOVER
+    </text>
+    <text x="1128" y="264" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="0.8" fill="#c3c2b4">
+      ethos-browser.com
+    </text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="12" fill="none" stroke="#ece6d8" stroke-opacity="0.14" />
+</svg>

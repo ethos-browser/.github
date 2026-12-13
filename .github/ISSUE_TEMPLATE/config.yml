@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ethos Browser Website & Team Access
+    url: https://ethos-browser.com/#access
+    about: Request access for your team or learn more about Ethos Browser.
+  - name: Acceptable Use Policy
+    url: https://ethos-browser.com/acceptable-use
+    about: Review what Ethos Browser is built for and our enforcement standards.
+  - name: Security & Abuse Reports
+    url: mailto:hello@ethos-browser.com
+    about: Report vulnerabilities or abuse privately instead of opening a public issue.
