@@ -1,9 +1,9 @@
 <p align="center">
   <a href="https://ethos-browser.com">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ethos-browser/.github/main/assets/banner-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ethos-browser/.github/main/assets/banner-light.svg" />
-      <img alt="Ethos Browser — Every agent gets a persona." src="https://raw.githubusercontent.com/ethos-browser/.github/main/assets/banner-light.svg" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ethos-browser/.github/main/assets/banner-dark.png" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ethos-browser/.github/main/assets/banner-light.png" />
+      <img alt="Ethos Browser — Every agent gets a persona." src="https://raw.githubusercontent.com/ethos-browser/.github/main/assets/banner-light.png" width="100%" />
     </picture>
   </a>
 </p>
