@@ -40,6 +40,10 @@ Ethos is a browser product by [Celados](https://celados.com): a Mac app, a CLI a
 
 Public examples and an agent skill will be published here. No dates.
 
+### Resources
+
+- **[awesome-browser-agents](https://github.com/ethos-browser/awesome-browser-agents)**: a curated list of browser agents and agent browser infrastructure.
+
 ---
 
 <p align="center">
