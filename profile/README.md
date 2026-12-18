@@ -13,8 +13,6 @@
   &nbsp;&middot;&nbsp;
   <a href="https://ethos-browser.com/#access">Request Access</a>
   &nbsp;&middot;&nbsp;
-  <a href="https://ethos-browser.com/acceptable-use">Acceptable Use</a>
-  &nbsp;&middot;&nbsp;
   <a href="https://celados.com">Celados</a>
   &nbsp;&middot;&nbsp;
   <a href="mailto:hello@ethos-browser.com">Contact</a>
@@ -32,14 +30,13 @@ Ethos is a browser product by [Celados](https://celados.com): a Mac app, a CLI a
 |---|---|
 | **A persona per account** | One persona per brand, channel, region or client: its own Mac profile, network exit, locale and stored sign-ins. The network is checked before launch; if it leaks or lands in the wrong region, the browser does not start. |
 | **One operator at a time** | An agent or a person claims a persona with a reason (a lease), so nobody collides on the same account. |
-| **People in the loop** | When a site asks for verification, the agent calls for a person, who takes over in a live view and hands back. Outward actions your policy marks for sign-off wait for a teammate's approval. Ethos never solves CAPTCHAs. |
+| **People in the loop** | When a site asks for verification, the agent calls for a person, who takes over in a live view and hands back. Outward actions your policy marks for sign-off wait for a teammate's approval. |
 | **Secrets by reference** | Passwords, 2FA codes and passkeys are filled from the built-in vault by handle, only on the exact site they belong to, and masked in every result, log and audit. Recordings burn redactions into the pixels. |
 | **Built for agents** | A persistent scripting REPL driven from the `ethos` CLI by Claude Code, Codex or your own agent. Declared outcomes instead of sleeps; errors say what to do next. |
 
 ### Start here
 
 - **[ethos-browser.com](https://ethos-browser.com)**: what Ethos is and how access works. **[Request access](https://ethos-browser.com/#access)**; we reply within two business days.
-- **[Acceptable Use](https://ethos-browser.com/acceptable-use)**: accounts you own or are authorized in writing to operate, within each site's rules.
 
 Public examples and an agent skill will be published here. No dates.
 
