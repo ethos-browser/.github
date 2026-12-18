@@ -22,31 +22,26 @@
 
 ---
 
-Today an AI agent is a stranger every time it opens a browser — signed out, on a synthetic machine, stopped at the first checkpoint before it has done any real work.
+**Ethos is the browser for AI agents.** Each agent works inside its own *persona*: a device, network, locale and signed-in accounts that stay the same run after run, while your team approves what matters and takes over live.
 
-**Ethos Browser** gives every agent on your team its own persistent **persona**: a genuine desktop environment, dedicated regional network, intact sessions from run to run, exclusive team leases, and instant human takeover whenever a site asks for verification.
+Ethos is a browser product by [Celados](https://celados.com): a Mac app, a CLI and a team console. It is not an agent framework. Access is by application.
 
-### What we build
+### What it does
 
-| Pillar | What it solves |
-| --- | --- |
-| **Dedicated Personas** | One real desktop environment per storefront, brand, or client account. Sessions, locale, and regional egress stay consistent across every run. |
-| **Team Lease Governance** | Exclusive leases prevent two agents or teammates from colliding on the same account. High-impact actions wait for approval; every step is attributed in an audit log. |
-| **Human-in-the-Loop** | When a site asks for verification, the agent pauses cleanly. A teammate takes over in Live View, completes the check, and hands control right back. |
+| | |
+|---|---|
+| **A persona per account** | One persona per brand, channel, region or client: its own Mac profile, network exit, locale and stored sign-ins. The network is checked before launch; if it leaks or lands in the wrong region, the browser does not start. |
+| **One operator at a time** | An agent or a person claims a persona with a reason (a lease), so nobody collides on the same account. |
+| **People in the loop** | When a site asks for verification, the agent calls for a person, who takes over in a live view and hands back. Outward actions your policy marks for sign-off wait for a teammate's approval. Ethos never solves CAPTCHAs. |
+| **Secrets by reference** | Passwords, 2FA codes and passkeys are filled from the built-in vault by handle, only on the exact site they belong to, and masked in every result, log and audit. Recordings burn redactions into the pixels. |
+| **Built for agents** | A persistent scripting REPL driven from the `ethos` CLI by Claude Code, Codex or your own agent. Declared outcomes instead of sleeps; errors say what to do next. |
 
-### Open-source ecosystem
+### Start here
 
-This organization hosts the public tooling, benchmarks, and operational playbooks built around Ethos Browser:
+- **[ethos-browser.com](https://ethos-browser.com)**: what Ethos is and how access works. **[Request access](https://ethos-browser.com/#access)**; we reply within two business days.
+- **[Acceptable Use](https://ethos-browser.com/acceptable-use)**: accounts you own or are authorized in writing to operate, within each site's rules.
 
-| Track | Focus | Status |
-| --- | --- | --- |
-| **Drivers & CLI** | Agent-native browser driver, snapshot/ref primitives, and MCP/CLI tooling for Claude Code, Codex, and custom agents. | `coming soon` |
-| **Environment Benchmarks** | Reproducible diagnostics and public benchmarks comparing real desktop sessions against virtualized headless browsers. | `coming soon` |
-| **Operation Playbooks** | Ready-to-run `AGENTS.md` guides, prompts, and workflows for e-commerce research, content operations, and competitive intelligence. | `coming soon` |
-
-### Acceptable use & trust
-
-Ethos is built exclusively for legitimate business teams operating accounts they own or are authorized in writing to manage. **We never automate CAPTCHAs or bypass platform verification.** See our full [Acceptable Use Policy](https://ethos-browser.com/acceptable-use).
+Public examples and an agent skill will be published here. No dates.
 
 ---
 
