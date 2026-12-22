@@ -42,7 +42,6 @@ Ethos is a browser product by [Celados](https://celados.com): a Mac app, a CLI a
 
 - **[agent-skills](https://github.com/ethos-browser/agent-skills)**: production browser research skills (`SKILL.md`) for Claude Code, Codex and Cursor — Ahrefs SEO & traffic audits, e-commerce competitor & product scouting, Reddit/X market research and YouTube content intelligence.
 - **[site-kit](https://github.com/ethos-browser/site-kit)**: typed site library contract & `http → script → agent` degradation ladder with declarative side-effect boundaries and page ownership.
-- **[agent-overlay](https://github.com/ethos-browser/agent-overlay)**: zero-dependency, pure-function cursor kinematics, click pulses and Agent Frame shader renderer (Canvas2D, WebGL2, SVG, WGSL) for browser agent viewers and recordings.
 - **[awesome-browser-agents](https://github.com/ethos-browser/awesome-browser-agents)**: a curated list of browser agents and agent browser infrastructure.
 
 ---
